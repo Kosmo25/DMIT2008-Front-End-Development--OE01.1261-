@@ -1,8 +1,14 @@
 # Theory 2
 
-> Student Name: **YOUR_NAME**
+# Theory 2
 
-![Website Screenshot](./docs/images/screenshot.png)
+> Student Name: **Cullen Snyder**
+>
+> GitHub Username: **Kosmo25**
+
+**Deployed Website:** [kosmo25.netlify.app](https://kosmo25.netlify.app/)
+
+![Website Screenshot](./docs/images/Screenshot.png)
 
 In this assignment, you will demonstrate your ability to
 
