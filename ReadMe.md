@@ -8,7 +8,7 @@
 
 **Deployed Website:** [kosmo25.netlify.app](https://kosmo25.netlify.app/)
 
-![Website Screenshot](./docs/images/screenshot.png)
+![Website Screenshot](./docs/images/Screenshot.png)
 
 In this assignment, you will demonstrate your ability to
 
