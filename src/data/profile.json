@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Cullen Snyder - Software Development Student",
+    "description": "I'm a software development student at NAIT from Yellowknife, Northwest Territories. I'm learning programming, front-end development and database development.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
@@ -11,97 +11,87 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Cullen Snyder",
+    "jobTitle": "Software Development Student",
+    "worksFor": "NAIT (Student)",
+    "location": "Yellowknife, Northwest Territories",
+    "countryCode": "CA",
+    "nationality": "",
+    "publisherName": "Cullen Snyder",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://www.linkedin.com/in/cullen-snyder-703756267",
+      "https://github.com/Kosmo25"
     ]
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Cullen Snyder",
+    "summary": "a software development student at NAIT learning front-end development and building web applications",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/Kosmo25"
       },
       {
         "ariaLabel": "linkedin profile",
-        "screenReaderLabel": "Linkedin Profile",
+        "screenReaderLabel": "LinkedIn Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://www.linkedin.com/in/cullen-snyder-703756267"
       }
     ],
-    "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
-      "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
-    },
+    "supportLink": null,
     "image": {
-      "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "src": "/profile.jpg",
+      "alt": "Profile picture of Cullen Snyder"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "intro": "Hi, I'm Cullen, a software development student at NAIT from Yellowknife, Northwest Territories, Canada.",
+    "toolsIntro": "Some of the languages and tools I have learned include:",
     "tools": [
-      "JavaScript",
+      "C#",
+      "Command Line",
+      "HTML and CSS",
       "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "Figma",
+      "JavaScript",
+      "Microsoft SQL Server",
+      "Visual Studio Code",
+      "Visual Studio",
+      "FileZilla"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "Outside of coding, I enjoy reading, playing video games, watching movies, TV shows and YouTube, camping, and spending time with friends. I also have an interest in Greek and Roman mythology.",
+    "approach": "I enjoy learning new tools and working through problems one step at a time. I try to keep my code simple and build on what I have learned in class."
   },
   "contacts": {
     "title": "Let's start working together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "kingpanda2565@gmail.com",
+    "location": "Yellowknife, Northwest Territories, Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
-        "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/cullen-snyder-703756267"
       },
       {
-        "label": "Github",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "label": "GitHub",
+        "url": "https://github.com/Kosmo25"
       }
     ]
   },
   "timeZone": {
     "title": "Time zone",
-    "zone": "America/Edmonton"
+    "zone": "America/Yellowknife"
   },
   "now": {
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Currently studying software development at NAIT"
   },
   "sections": {
     "schoolAssignment": {
