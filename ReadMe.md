@@ -1,7 +1,5 @@
 # Theory 2
 
-# Theory 2
-
 > Student Name: **Cullen Snyder**
 >
 > GitHub Username: **Kosmo25**
